@@ -32,3 +32,11 @@ test('renders as router link when to is provided', () => {
   expect(link).toHaveAttribute('href', '/login');
   expect(link).toHaveClass('button', 'button-primary');
 });
+
+test('uses default type and primary variant when not provided', () => {
+  render(<Button>Default button</Button>);
+
+  const button = screen.getByRole('button', { name: /default button/i });
+  expect(button).toHaveAttribute('type', 'button');
+  expect(button).toHaveClass('button', 'button-primary');
+});

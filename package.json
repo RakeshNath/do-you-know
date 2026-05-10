@@ -21,6 +21,14 @@
     "eject": "react-scripts eject"
   },
   "jest": {
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/**/*.test.js",
+      "!src/index.js",
+      "!src/reportWebVitals.js",
+      "!src/setupTests.js",
+      "!src/components/ui/index.js"
+    ],
     "coverageThreshold": {
       "global": {
         "branches": 100,

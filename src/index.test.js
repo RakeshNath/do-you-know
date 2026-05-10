@@ -1,26 +1,26 @@
-import ReactDOM from 'react-dom/client';
-import reportWebVitals from './reportWebVitals';
-
-jest.mock('react-dom/client', () => ({
-  createRoot: jest.fn(() => ({
-    render: jest.fn(),
-  })),
-}));
-
-jest.mock('./reportWebVitals', () => jest.fn());
-
-jest.mock('./App', () => () => null);
+beforeEach(() => {
+  jest.resetModules();
+  jest.clearAllMocks();
+});
 
 test('boots app by creating root, rendering app, and calling web vitals', () => {
+  const mockRender = jest.fn();
+  const mockCreateRoot = jest.fn(() => ({ render: mockRender }));
+  const mockReportWebVitals = jest.fn();
+
   document.body.innerHTML = '<div id="root"></div>';
+
+  jest.doMock('react-dom/client', () => ({
+    createRoot: mockCreateRoot,
+  }));
+  jest.doMock('./reportWebVitals', () => mockReportWebVitals);
+  jest.doMock('./App', () => () => null);
 
   jest.isolateModules(() => {
     require('./index');
   });
 
-  expect(ReactDOM.createRoot).toHaveBeenCalledWith(document.getElementById('root'));
-
-  const rootApi = ReactDOM.createRoot.mock.results[0].value;
-  expect(rootApi.render).toHaveBeenCalledTimes(1);
-  expect(reportWebVitals).toHaveBeenCalledTimes(1);
+  expect(mockCreateRoot).toHaveBeenCalledWith(document.getElementById('root'));
+  expect(mockRender).toHaveBeenCalledTimes(1);
+  expect(mockReportWebVitals).toHaveBeenCalledTimes(1);
 });
