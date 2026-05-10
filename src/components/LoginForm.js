@@ -1,6 +1,9 @@
 import { useState } from 'react';
 import { DEMO_CREDENTIALS } from '../constants/demoAuth';
+import content from '../constants/content.json';
 import { Button } from './ui';
+
+const { loginForm } = content;
 
 function LoginForm({ className = '' }) {
   const [email, setEmail] = useState('');
@@ -15,14 +18,14 @@ function LoginForm({ className = '' }) {
     if (email === DEMO_CREDENTIALS.email && password === DEMO_CREDENTIALS.password) {
       setStatus({
         type: 'success',
-        message: 'Login success! You can now continue wiring your real backend auth.',
+        message: loginForm.messages.success,
       });
       return;
     }
 
     setStatus({
       type: 'error',
-      message: 'Invalid credentials. Use the demo credentials shown below.',
+      message: loginForm.messages.error,
     });
   };
 
@@ -35,35 +38,35 @@ function LoginForm({ className = '' }) {
   return (
     <>
       <form className={formClass} onSubmit={handleSubmit}>
-        <label htmlFor="email">Email</label>
+        <label htmlFor="email">{loginForm.emailLabel}</label>
         <input
           id="email"
           name="email"
           type="email"
-          placeholder="you@example.com"
+          placeholder={loginForm.emailPlaceholder}
           value={email}
           onChange={(event) => setEmail(event.target.value)}
           required
         />
 
-        <label htmlFor="password">Password</label>
+        <label htmlFor="password">{loginForm.passwordLabel}</label>
         <input
           id="password"
           name="password"
           type="password"
-          placeholder="Enter password"
+          placeholder={loginForm.passwordPlaceholder}
           value={password}
           onChange={(event) => setPassword(event.target.value)}
           required
         />
 
         <Button type="submit" variant="primary" block>
-          Login
+          {loginForm.loginButton}
         </Button>
       </form>
 
       <Button type="button" variant="secondary" block onClick={applyDemoCredentials}>
-        Autofill demo credentials
+        {loginForm.autofillButton}
       </Button>
 
       {status.type !== 'idle' && (
@@ -72,13 +75,13 @@ function LoginForm({ className = '' }) {
         </p>
       )}
 
-      <div className="demo-credentials" aria-label="Demo login credentials">
-        <p>Demo login credentials</p>
+      <div className="demo-credentials" aria-label={loginForm.demoCredentials.ariaLabel}>
+        <p>{loginForm.demoCredentials.title}</p>
         <p>
-          Email: <strong>{DEMO_CREDENTIALS.email}</strong>
+          {loginForm.demoCredentials.emailPrefix} <strong>{DEMO_CREDENTIALS.email}</strong>
         </p>
         <p>
-          Password: <strong>{DEMO_CREDENTIALS.password}</strong>
+          {loginForm.demoCredentials.passwordPrefix} <strong>{DEMO_CREDENTIALS.password}</strong>
         </p>
       </div>
     </>

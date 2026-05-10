@@ -1,35 +1,8 @@
 import LoginForm from './LoginForm';
 import { Button } from './ui';
+import content from '../constants/content.json';
 
-const OFFER_ITEMS = [
-  {
-    title: 'Live Quiz Rooms',
-    detail:
-      'Host energizing quiz sessions with music cues, countdown timers, and instant scoreboards.',
-  },
-  {
-    title: 'Question Library',
-    detail:
-      'Build reusable question banks by topic, difficulty, and language for faster quiz setup.',
-  },
-  {
-    title: 'Player Analytics',
-    detail:
-      'Track participation trends, accuracy heatmaps, and leaderboard consistency for every event.',
-  },
-  {
-    title: 'Classroom & Team Mode',
-    detail:
-      'Run quizzes for schools, hiring drives, training cohorts, and team-building sessions.',
-  },
-];
-
-const STEPS = [
-  'Create your quiz in minutes using templates or custom questions.',
-  'Share the game PIN and let players join from any device.',
-  'Launch live rounds and watch rankings update in real-time.',
-  'Review reports and replay missed questions for better learning outcomes.',
-];
+const { home } = content;
 
 function HomePage() {
   return (
@@ -39,27 +12,24 @@ function HomePage() {
 
       <div className="landing-shell">
         <section className="hero-card">
-          <p className="eyebrow">DO YOU KNOW</p>
-          <h1>Fast quizzes. Live energy. Zero boredom.</h1>
-          <p className="hero-copy">
-            Build playful quizzes, host live game rooms, and track leaderboards
-            in real-time.
-          </p>
+          <p className="eyebrow">{home.hero.eyebrow}</p>
+          <h1>{home.hero.title}</h1>
+          <p className="hero-copy">{home.hero.copy}</p>
 
           <div className="hero-actions">
             <Button to="/login" variant="primary">
-              Join a quiz
+              {home.hero.primaryCta}
             </Button>
             <Button type="button" variant="secondary">
-              Host a game
+              {home.hero.secondaryCta}
             </Button>
           </div>
         </section>
 
-        <section className="info-section" aria-label="What this quiz service offers" id="offers">
-          <h2>What this quiz platform offers</h2>
+        <section className="info-section" aria-label={home.offers.ariaLabel} id="offers">
+          <h2>{home.offers.title}</h2>
           <div className="offer-grid">
-            {OFFER_ITEMS.map((item) => (
+            {home.offers.items.map((item) => (
               <article key={item.title} className="offer-card">
                 <h3>{item.title}</h3>
                 <p>{item.detail}</p>
@@ -68,10 +38,10 @@ function HomePage() {
           </div>
         </section>
 
-        <section className="info-section" aria-label="How it works">
-          <h2>How it works</h2>
+        <section className="info-section" aria-label={home.howItWorks.ariaLabel}>
+          <h2>{home.howItWorks.title}</h2>
           <ol className="steps-list">
-            {STEPS.map((step) => (
+            {home.howItWorks.steps.map((step) => (
               <li key={step}>{step}</li>
             ))}
           </ol>
@@ -79,26 +49,20 @@ function HomePage() {
 
         <section className="quick-login-section" id="login">
           <div className="quick-login-copy">
-            <p className="eyebrow">LOGIN SECTION</p>
-            <h2>Start quickly with demo access</h2>
-            <p>
-              Use the sample credentials to test flows while you wire backend
-              authentication.
-            </p>
+            <p className="eyebrow">{home.quickLogin.eyebrow}</p>
+            <h2>{home.quickLogin.title}</h2>
+            <p>{home.quickLogin.copy}</p>
           </div>
           <div className="quick-login-card">
             <LoginForm className="compact-login-form" />
           </div>
         </section>
 
-        <section className="cta-band" aria-label="Final call to action">
-          <h2>Ready to run your first live quiz?</h2>
-          <p>
-            Create a game room, invite players, and turn every session into a
-            high-energy learning challenge.
-          </p>
+        <section className="cta-band" aria-label={home.cta.ariaLabel}>
+          <h2>{home.cta.title}</h2>
+          <p>{home.cta.copy}</p>
           <Button to="/login" variant="primary">
-            Go to dedicated login page
+            {home.cta.button}
           </Button>
         </section>
       </div>

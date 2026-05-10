@@ -1,0 +1,93 @@
+{
+  "layout": {
+    "brandKicker": "QUIZ PORTAL",
+    "title": "Do You Know",
+    "subtitle": "Play, host, and track quizzes in one place.",
+    "menuAriaLabel": "Main menu",
+    "menu": {
+      "home": "Home",
+      "login": "Login",
+      "offers": "Offers"
+    },
+    "footer": {
+      "title": "Do You Know Quiz Service",
+      "subtitle": "Designed for classrooms, teams, events, and communities."
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "DO YOU KNOW",
+      "title": "Fast quizzes. Live energy. Zero boredom.",
+      "copy": "Build playful quizzes, host live game rooms, and track leaderboards in real-time.",
+      "primaryCta": "Join a quiz",
+      "secondaryCta": "Host a game"
+    },
+    "offers": {
+      "ariaLabel": "What this quiz service offers",
+      "title": "What this quiz platform offers",
+      "items": [
+        {
+          "title": "Live Quiz Rooms",
+          "detail": "Host energizing quiz sessions with music cues, countdown timers, and instant scoreboards."
+        },
+        {
+          "title": "Question Library",
+          "detail": "Build reusable question banks by topic, difficulty, and language for faster quiz setup."
+        },
+        {
+          "title": "Player Analytics",
+          "detail": "Track participation trends, accuracy heatmaps, and leaderboard consistency for every event."
+        },
+        {
+          "title": "Classroom & Team Mode",
+          "detail": "Run quizzes for schools, hiring drives, training cohorts, and team-building sessions."
+        }
+      ]
+    },
+    "howItWorks": {
+      "ariaLabel": "How it works",
+      "title": "How it works",
+      "steps": [
+        "Create your quiz in minutes using templates or custom questions.",
+        "Share the game PIN and let players join from any device.",
+        "Launch live rounds and watch rankings update in real-time.",
+        "Review reports and replay missed questions for better learning outcomes."
+      ]
+    },
+    "quickLogin": {
+      "eyebrow": "LOGIN SECTION",
+      "title": "Start quickly with demo access",
+      "copy": "Use the sample credentials to test flows while you wire backend authentication."
+    },
+    "cta": {
+      "ariaLabel": "Final call to action",
+      "title": "Ready to run your first live quiz?",
+      "copy": "Create a game room, invite players, and turn every session into a high-energy learning challenge.",
+      "button": "Go to dedicated login page"
+    }
+  },
+  "loginPage": {
+    "title": "Welcome back",
+    "copy": "Sign in to continue your quiz streak. Demo credentials are included below for local setup.",
+    "footerPrefix": "New here?",
+    "footerLink": "Back to home"
+  },
+  "loginForm": {
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter password",
+    "loginButton": "Login",
+    "autofillButton": "Autofill demo credentials",
+    "messages": {
+      "success": "Login success! You can now continue wiring your real backend auth.",
+      "error": "Invalid credentials. Use the demo credentials shown below."
+    },
+    "demoCredentials": {
+      "ariaLabel": "Demo login credentials",
+      "title": "Demo login credentials",
+      "emailPrefix": "Email:",
+      "passwordPrefix": "Password:"
+    }
+  }
+}
