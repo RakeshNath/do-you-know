@@ -3,6 +3,7 @@ import ActiveGamesPage from './components/pages/ActiveGamesPage';
 import AppLayout from './components/layout/AppLayout';
 import CreateQuizPage from './components/pages/CreateQuizPage';
 import HomePage from './components/pages/HomePage';
+import HelpPage from './components/pages/HelpPage';
 import JoinPage from './components/pages/JoinPage';
 import LoginPage from './components/pages/LoginPage';
 import DashboardPage from './components/pages/DashboardPage';
@@ -16,6 +17,7 @@ function App() {
       <Routes>
         <Route element={<AppLayout />}>
           <Route path="/" element={<HomePage />} />
+          <Route path="/help" element={<HelpPage />} />
           <Route path="/join" element={<JoinPage />} />
           <Route path="/host" element={<LoginPage />} />
           <Route path="/login" element={<LoginPage />} />

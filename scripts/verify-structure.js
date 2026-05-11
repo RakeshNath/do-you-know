@@ -8,6 +8,7 @@ const requiredPaths = [
   'src/components/layout/ProtectedRoute.js',
   'src/components/navigation/ProfileDropdown.js',
   'src/components/pages/HomePage.js',
+  'src/components/pages/HelpPage.js',
   'src/components/forms/LoginForm.js',
   'src/components/forms/JoinGameForm.js',
   'src/config/config.js',

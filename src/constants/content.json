@@ -8,7 +8,7 @@
       "home": "Home",
       "join": "Join",
       "host": "Host",
-      "offers": "Offers"
+      "help": "Help"
     },
     "footer": {
       "title": "Do You Know Quiz Service",
@@ -95,7 +95,67 @@
   },
   "createQuizPage": {
     "title": "Create quiz",
-    "copy": "Build and publish new quizzes from this protected workspace."
+    "copy": "Build and publish new quizzes from this protected workspace.",
+    "form": {
+      "titleLabel": "Quiz title",
+      "titlePlaceholder": "Enter a quiz title",
+      "topicLabel": "Topic",
+      "topicPlaceholder": "Select a topic",
+      "topicOptions": [
+        "General knowledge",
+        "Science",
+        "History",
+        "Sports",
+        "Movies",
+        "Technology"
+      ],
+      "settings": {
+        "title": "Quiz settings",
+        "timeLimitLegend": "Time per question",
+        "defaultTimeMode": "regular",
+        "timeLimitOptions": [
+          { "label": "Rapid", "value": "rapid", "seconds": 10 },
+          { "label": "Regular", "value": "regular", "seconds": 15 },
+          { "label": "Per question", "value": "question", "hint": "Set in each question" }
+        ],
+        "questionTimeLabel": "Answer time for this question (seconds)",
+        "difficultyLabel": "Difficulty",
+        "difficultyOptions": [
+          "Easy",
+          "Medium",
+          "Hard"
+        ],
+        "shuffleLabel": "Shuffle question order",
+        "continue": "Continue to questions"
+      },
+      "questions": {
+        "title": "Questions",
+        "continue": "Continue"
+      },
+      "publish": {
+        "title": "Publish"
+      },
+      "questionTextLabelPrefix": "Question text",
+      "questionImageLabelPrefix": "Question image",
+      "optionTextLabelPrefix": "Option text",
+      "optionImageLabelPrefix": "Option image",
+      "correctOptionLabelPrefix": "Correct answer",
+      "preview": {
+        "button": "Preview payload",
+        "title": "Preview DB payload",
+        "copy": "This is how the quiz draft will be structured before saving to the database."
+      },
+      "optionCount": 4,
+      "addQuestion": "Add question",
+      "removeQuestion": "Remove",
+      "submit": "Save quiz draft",
+      "messages": {
+        "error": "Add a quiz title, choose a topic, and complete each question with four valid options and at least one correct answer.",
+        "settingsError": "Complete quiz title and topic before moving to questions.",
+        "questionsError": "Complete all questions and choose at least one correct answer before publishing.",
+        "success": "Quiz draft saved locally. You can wire backend persistence next."
+      }
+    }
   },
   "activeGamesPage": {
     "title": "Active games",
@@ -106,6 +166,22 @@
     "copy": "Enter the game code shared by the host to join an active room from any device.",
     "footerPrefix": "Need to host instead?",
     "footerLink": "Go to host page"
+  },
+  "helpPage": {
+    "title": "How to play",
+    "copy": "This page explains the full flow for players and hosts so you can get started quickly.",
+    "forPlayersTitle": "For players",
+    "forPlayersSteps": [
+      "Open Join and enter the code shared by your host.",
+      "Wait in the lobby until the host starts the quiz.",
+      "Answer quickly and accurately to climb the leaderboard."
+    ],
+    "forHostsTitle": "For hosts",
+    "forHostsSteps": [
+      "Open Host and sign in with your account.",
+      "Create or launch a quiz from your dashboard.",
+      "Share the game code with players and start when everyone is ready."
+    ]
   },
   "loginForm": {
     "emailLabel": "Email",

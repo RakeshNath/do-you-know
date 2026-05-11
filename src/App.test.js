@@ -50,6 +50,23 @@ test('renders join route and toggles active menu link', () => {
   expect(hostLink).not.toHaveClass('active');
 });
 
+test('renders help route and toggles active menu link', () => {
+  render(
+    <MemoryRouter initialEntries={['/help']}>
+      <App />
+    </MemoryRouter>
+  );
+
+  expect(screen.getByRole('heading', { name: /how to play/i })).toBeInTheDocument();
+
+  const menu = screen.getByLabelText(/main menu/i);
+  const homeLink = within(menu).getByRole('link', { name: /home/i });
+  const helpLink = within(menu).getByRole('link', { name: /help/i });
+
+  expect(homeLink).not.toHaveClass('active');
+  expect(helpLink).toHaveClass('active');
+});
+
 test('renders host route and toggles active menu link', () => {
   render(
     <MemoryRouter initialEntries={['/host']}>

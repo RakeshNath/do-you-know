@@ -56,9 +56,9 @@ function AppLayout() {
               <NavLink to="/host" className={({ isActive }) => (isActive ? 'menu-link active' : 'menu-link')}>
                 {layout.menu.host}
               </NavLink>
-              <a className="menu-link" href="#offers">
-                {layout.menu.offers}
-              </a>
+              <NavLink to="/help" className={({ isActive }) => (isActive ? 'menu-link active' : 'menu-link')}>
+                {layout.menu.help}
+              </NavLink>
             </>
           )}
         </div>

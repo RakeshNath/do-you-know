@@ -1,0 +1,1996 @@
+
+> do-you-know@0.1.0 test
+> react-scripts test src/components/pages/CreateQuizPage.test.js --watchAll=false
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+
+    [0m [90m  6 |[39m
+     [90m  7 |[39m [36mfunction[39m renderPage() {
+    [31m[1m>[22m[39m[90m  8 |[39m   [36mreturn[39m render(
+     [90m    |[39m                [31m[1m^[22m[39m
+     [90m  9 |[39m     [33m<[39m[33mMemoryRouter[39m[33m>[39m
+     [90m 10 |[39m       [33m<[39m[33mAuthProvider[39m[33m>[39m
+     [90m 11 |[39m         [33m<[39m[33mCreateQuizPage[39m [33m/[39m[33m>[39m[0m
+
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:9:13)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/deprecations.ts:26:5)
+      at node_modules/react-router/lib/components.tsx:257:25
+      at Object.react_stack_bottom_frame (node_modules/react-dom/cjs/react-dom-client.development.js:25989:20)
+      at runWithFiberInDEV (node_modules/react-dom/cjs/react-dom-client.development.js:874:13)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom-client.development.js:13249:29)
+      at commitHookPassiveMountEffects (node_modules/react-dom/cjs/react-dom-client.development.js:13336:11)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom-client.development.js:15484:13)
+      at recursivelyTraversePassiveMountEffects (node_modules/react-dom/cjs/react-dom-client.development.js:15439:11)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom-client.development.js:15519:11)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom-client.development.js:18432:9)
+      at node_modules/react-dom/cjs/react-dom-client.development.js:17923:15
+      at flushActQueue (node_modules/react/cjs/react.development.js:590:34)
+      at Object.<anonymous>.process.env.NODE_ENV.exports.act (node_modules/react/cjs/react.development.js:884:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:46:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:189:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:291:10)
+      at renderPage (src/components/pages/CreateQuizPage.test.js:8:16)
+      at Object.<anonymous> (src/components/pages/CreateQuizPage.test.js:51:3)
+      at TestScheduler.scheduleTests (node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (node_modules/@jest/core/build/cli/index.js:173:3)
+
+  console.warn
+    ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+    [0m [90m  6 |[39m
+     [90m  7 |[39m [36mfunction[39m renderPage() {
+    [31m[1m>[22m[39m[90m  8 |[39m   [36mreturn[39m render(
+     [90m    |[39m                [31m[1m^[22m[39m
+     [90m  9 |[39m     [33m<[39m[33mMemoryRouter[39m[33m>[39m
+     [90m 10 |[39m       [33m<[39m[33mAuthProvider[39m[33m>[39m
+     [90m 11 |[39m         [33m<[39m[33mCreateQuizPage[39m [33m/[39m[33m>[39m[0m
+
+      at warnOnce (node_modules/react-router/lib/deprecations.ts:9:13)
+      at logDeprecation (node_modules/react-router/lib/deprecations.ts:14:3)
+      at logV6DeprecationWarnings (node_modules/react-router/lib/deprecations.ts:37:5)
+      at node_modules/react-router/lib/components.tsx:257:25
+      at Object.react_stack_bottom_frame (node_modules/react-dom/cjs/react-dom-client.development.js:25989:20)
+      at runWithFiberInDEV (node_modules/react-dom/cjs/react-dom-client.development.js:874:13)
+      at commitHookEffectListMount (node_modules/react-dom/cjs/react-dom-client.development.js:13249:29)
+      at commitHookPassiveMountEffects (node_modules/react-dom/cjs/react-dom-client.development.js:13336:11)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom-client.development.js:15484:13)
+      at recursivelyTraversePassiveMountEffects (node_modules/react-dom/cjs/react-dom-client.development.js:15439:11)
+      at commitPassiveMountOnFiber (node_modules/react-dom/cjs/react-dom-client.development.js:15519:11)
+      at flushPassiveEffects (node_modules/react-dom/cjs/react-dom-client.development.js:18432:9)
+      at node_modules/react-dom/cjs/react-dom-client.development.js:17923:15
+      at flushActQueue (node_modules/react/cjs/react.development.js:590:34)
+      at Object.<anonymous>.process.env.NODE_ENV.exports.act (node_modules/react/cjs/react.development.js:884:10)
+      at node_modules/@testing-library/react/dist/act-compat.js:46:25
+      at renderRoot (node_modules/@testing-library/react/dist/pure.js:189:26)
+      at render (node_modules/@testing-library/react/dist/pure.js:291:10)
+      at renderPage (src/components/pages/CreateQuizPage.test.js:8:16)
+      at Object.<anonymous> (src/components/pages/CreateQuizPage.test.js:51:3)
+      at TestScheduler.scheduleTests (node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (node_modules/@jest/core/build/cli/index.js:173:3)
+
+FAIL src/components/pages/CreateQuizPage.test.js
+  ✓ starts with settings accordion open (65 ms)
+  ✓ blocks moving to questions when settings are incomplete (21 ms)
+  ✓ moves to questions after settings are complete (28 ms)
+  ✕ adds question blocks in questions step (30 ms)
+  ✕ updates question text only for targeted question (22 ms)
+  ✓ shows add action for a new draft question card (19 ms)
+  ✕ updates question image only for targeted question (20 ms)
+  ✕ updates option image only for targeted question (20 ms)
+  ✓ supports clearing uploaded image files for question and option (33 ms)
+  ✓ blocks moving to publish when questions are invalid (21 ms)
+  ✓ opens publish step when questions are valid (54 ms)
+  ✓ allows toggling between accordion headers once prerequisites are met (62 ms)
+  ✓ toggles preview payload with uploaded file names (57 ms)
+  ✓ shows Rapid time limit (10s) in payload preview when Rapid is selected (65 ms)
+  ✓ shows three time mode options in settings (35 ms)
+  ✓ shows Regular time limit (15s) in payload preview by default (48 ms)
+  ✓ uses question-level time limit when Per question mode is selected (66 ms)
+  ✓ falls back to regular time when per-question input is not a number (59 ms)
+  ✓ saves draft successfully from publish step (75 ms)
+  ✓ shows generic submit error when publishing with invalid form data (4 ms)
+  ✓ does not open publish accordion directly when prerequisites are incomplete (18 ms)
+
+  ● adds question blocks in questions step
+
+    TestingLibraryElementError: Found multiple elements with the role "button" and name `/add question/i`
+
+    Here are the matching elements:
+
+    Ignored nodes: comments, script, style
+    [36m<button[39m
+      [33maria-label[39m=[32m"Add question 1"[39m
+      [33mclass[39m=[32m"button button-secondary"[39m
+      [33mtype[39m=[32m"button"[39m
+    [36m>[39m
+      [0mAdd[0m
+    [36m</button>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<button[39m
+      [33mclass[39m=[32m"button button-secondary"[39m
+      [33mtype[39m=[32m"button"[39m
+    [36m>[39m
+      [0mAdd question[0m
+    [36m</button>[39m
+
+    (If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, `getAllByText`, or `findAllByText`)).
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"page page-home"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"landing-shell"[39m
+          [36m>[39m
+            [36m<section[39m
+              [33mclass[39m=[32m"hero-card"[39m
+            [36m>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mHOST TOOLS[0m
+              [36m</p>[39m
+              [36m<h1>[39m
+                [0mCreate quiz[0m
+              [36m</h1>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"hero-copy"[39m
+              [36m>[39m
+                [0mBuild and publish new quizzes from this protected workspace.[0m
+              [36m</p>[39m
+              [36m<form[39m
+                [33mclass[39m=[32m"create-quiz-form"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33maria-label[39m=[32m"Create quiz steps"[39m
+                  [33mclass[39m=[32m"accordion-group"[39m
+                [36m>[39m
+                  [36m<section[39m
+                    [33mclass[39m=[32m"accordion-item"[39m
+                  [36m>[39m
+                    [36m<button[39m
+                      [33maria-expanded[39m=[32m"false"[39m
+                      [33mclass[39m=[32m"accordion-trigger"[39m
+                      [33mtype[39m=[32m"button"[39m
+                    [36m>[39m
+                      [0mQuiz settings[0m
+                    [36m</button>[39m
+                  [36m</section>[39m
+                  [36m<section[39m
+                    [33mclass[39m=[32m"accordion-item"[39m
+                  [36m>[39m
+                    [36m<button[39m
+                      [33maria-expanded[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"accordion-trigger"[39m
+                      [33mtype[39m=[32m"button"[39m
+                    [36m>[39m
+                      [0mQuestions[0m
+                    [36m</button>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"accordion-content"[39m
+                    [36m>[39m
+                      [36m<div[39m
+                        [33maria-label[39m=[32m"Quiz questions"[39m
+                        [33mclass[39m=[32m"quiz-questions"[39m
+                      [36m>[39m
+                        [36m<div[39m
+                          [33mclass[39m=[32m"quiz-question-card"[39m
+                        [36m>[39m
+                          [36m<label[39m
+                            [33mfor[39m=[32m"question-text-1"[39m
+                          [36m>[39m
+                            [0mQuestion[0m
+                          [36m</label>[39m
+                          [36m<div[39m
+                            [33mclass[39m=[32m"quiz-question-input-row"[39m
+                          [36m>[39m
+                            [36m<input[39m
+                              [33mclass[39m=[32m""[39m
+                              [33mid[39m=[32m"question-text-1"[39m
+                              [33mname[39m=[32m"question-text-1"[39m
+                              [33mplaceholder[39m=[32m"Type your question"[39m
+                              [33mtype[39m=[32m"text"[39m
+                              [33mvalue[39m=[32m""[39m
+                            [36m/>[39m
+                            [36m<label[39m
+                              [33maria-label[39m=[32m"Upload image for question 1"[39m
+                              [33mclass[39m=[32m"question-image-button"[39m
+                              [33mfor[39m=[32m"question-image-1"[39m
+                              [33mtitle[39m=[32m"Upload image"[39m
+                            [36m>[39m
+                              [36m<span[39m
+                                [33maria-hidden[39m=[32m"true"[39m
+                              [36m>[39m
+                                [0m↑[0m
+                              [36m</span>[39m
+                            [36m</label>[39m
+                          [36m</div>[39m
+                          [36m<input[39m
+                            [33maccept[39m=[32m"image/*"[39m
+                            [33maria-label[39m=[32m"Question image 1"[39m
+                            [33mclass[39m=[32m"question-image-input-hidden"[39m
+                            [33mid[39m=[32m"question-image-1"[39m
+                            [33mname[39m=[32m"question-image-1"[39m
+                            [33mtype[39m=[32m"file"[39m
+                          [36m/>[39m
+                          [36m<div[39m
+                            [33maria-label[39m=[32m"Options for question 1"[39m
+                            [33mclass[39m=[32m"quiz-options-grid"[39m
+                          [36m>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 1 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-1"[39m
+                                  [33mname[39m=[32m"option-text-1-1"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 1 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-1"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 1 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-1"[39m
+                                [33mname[39m=[32m"option-image-1-1"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-1"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 1 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-1"[39m
+                                  [33mname[39m=[32m"correct-option-1-1"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 2 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-2"[39m
+                                  [33mname[39m=[32m"option-text-1-2"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 2 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-2"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 2 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-2"[39m
+                                [33mname[39m=[32m"option-image-1-2"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-2"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 2 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-2"[39m
+                                  [33mname[39m=[32m"correct-option-1-2"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 3 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-3"[39m
+                                  [33mname[39m=[32m"option-text-1-3"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 3 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-3"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 3 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-3"[39m
+                                [33mname[39m=[32m"option-image-1-3"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-3"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 3 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-3"[39m
+                                  [33mname[39m=[32m"correct-option-1-3"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 4 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-4"[39m
+                                  [33mname[39m=[32m"option-text-1-4"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 4 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-4"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 4 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-4"[39m
+                                [33mname[39m=[32m"option-image-1-4"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-4"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 4 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-4"[39m
+                                  [33mname[39m=[32m"correct-option-1-4"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                          [36m</div>[39m
+                          [36m<fieldset[39m
+                            [33mclass[39m=[32m"quiz-time-limit-group"[39m
+                          [36m>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-time-row"[39m
+                            [36m>[39m
+                              [36m<legend>[39m
+                                [0mDifficulty[0m
+                                [0m [0m
+                                [0m1[0m
+                              [36m</legend>[39m
+                              [36m<div[39m
+                                [33maria-label[39m=[32m"Difficulty 1"[39m
+                                [33mclass[39m=[32m"segmented-radio segmented-radio-compact"[39m
+                                [33mrole[39m=[32m"radiogroup"[39m
+                              [36m>[39m
+                                [36m<label[39m
+                                  [33mclass[39m=[32m"segmented-radio-option"[39m
+                                [36m>[39m
+                                  [36m<input[39m
+                                    [33mname[39m=[32m"question-difficulty-1"[39m
+                                    [33mtype[39m=[32m"radio"[39m
+                                    [33mvalue[39m=[32m"Easy"[39m
+                                  [36m/>[39m
+                                  [36m<span[39m
+                                    [33mclass[39m=[32m"segmented-radio-label"[39m
+                                  [36m>[39m
+                                    [0mEasy[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                                [36m<label[39m
+                                  [33mclass[39m=[32m"segmented-radio-option is-selected"[39m
+                                [36m>[39m
+                                  [36m<input[39m
+                                    [33mchecked[39m=[32m""[39m
+                                    [33mname[39m=[32m"question-difficulty-1"[39m
+                                    [33mtype[39m=[32m"radio"[39m
+                                    [33mvalue[39m=[32m"Medium"[39m
+                                  [36m/>[39m
+                                  [36m<span[39m
+                                    [33mclass[39m=[32m"segmented-radio-label"[39m
+                                  [36m>[39m
+                                    [0mMedium[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                                [36m<label[39m
+                                  [33mclass[39m=[32m"segmented-radio-option"[39m
+                                [36m>[39m
+                                  [36m<input[39m
+                                    [33mname[39m=[32m"question-difficulty-1"[39m
+                                    [33mtype[39m=[32m"radio"[39m
+                                    [33mvalue[39m=[32m"Hard"[39m
+                                  [36m/>[39m
+                                  [36m<span[39m
+                                    [33mclass[39m=[32m"segmented-radio-label"[39m
+                                  [36m>[39m
+                                    [0mHard[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                            [36m</div>[39m
+                          [36m</fieldset>[39m
+                          [36m<button[39m
+                            [33maria-label[39m=[32m"Add question 1"[39m
+                            [33mclass[39m=[32m"button button-secondary"[39m
+                            [33mtype[39m=[32m"button"[39m
+                          [36m>[39m
+                            [0mAdd[0m
+                          [36m</button>[39m
+                        [36m</div>[39m
+                      [36m</div>[39m
+                      [36m<div[39m
+                        [33mclass[39m=[32m"create-quiz-actions"[39m
+                      [36m>[39m
+                        [36m<button[39m
+                          [33mclass[39m=[32m"button button-secondary"[39m
+                          [33mtype[39m=[32m"button"[39m
+                        [36m>[39m
+                          [0mAdd question[0m
+                        [36m</button>[39m
+                        [36m<button[39m
+                          [33mclass[39m=[32m"button button-secondary"[39m
+                          [33mtype[39m=[32m"button"[39m
+                        [36m>[39m
+                          [0mContinue to publish[0m
+                        [36m</button>[39m
+                      [36m</div>[39m
+                    [36m</div>[39m
+                  [36m</section>[39m
+                  [36m<section[39m
+                    [33mclass[39m=[32m"accordion-item"[39m
+                  [36m>[39m
+                    [36m<button[39m
+                      [33maria-expanded[39m=[32m"false"[39m
+                      [33mclass[39m=[32m"accordion-trigger"[39m
+                      [33mtype[39m=[32m"button"[39m
+                    [36m>[39m
+                      [0mPublish[0m
+                    [36m</button>[39m
+                  [36m</section>[39m
+                [36m</div>[39m
+              [36m</form>[39m
+            [36m</section>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+    [0m [90m 86 |[39m   expect(within(questions)[33m.[39mgetAllByLabelText([35m/^question$/i[39m))[33m.[39mtoHaveLength([35m1[39m)[33m;[39m
+     [90m 87 |[39m
+    [31m[1m>[22m[39m[90m 88 |[39m   fireEvent[33m.[39mclick(screen[33m.[39mgetByRole([32m'button'[39m[33m,[39m { name[33m:[39m [35m/add question/i[39m }))[33m;[39m
+     [90m    |[39m                          [31m[1m^[22m[39m
+     [90m 89 |[39m   expect(within(questions)[33m.[39mgetAllByLabelText([35m/^question$/i[39m))[33m.[39mtoHaveLength([35m2[39m)[33m;[39m
+     [90m 90 |[39m   expect(screen[33m.[39mgetByRole([32m'button'[39m[33m,[39m { name[33m:[39m [35m/add question 2/i[39m }))[33m.[39mtoBeInTheDocument()[33m;[39m
+     [90m 91 |[39m[0m
+
+      at Object.getElementError (node_modules/@testing-library/dom/dist/config.js:37:19)
+      at getElementError (node_modules/@testing-library/dom/dist/query-helpers.js:20:35)
+      at getMultipleElementsFoundError (node_modules/@testing-library/dom/dist/query-helpers.js:23:10)
+      at node_modules/@testing-library/dom/dist/query-helpers.js:55:13
+      at getByRole (node_modules/@testing-library/dom/dist/query-helpers.js:95:19)
+      at Object.<anonymous> (src/components/pages/CreateQuizPage.test.js:88:26)
+      at TestScheduler.scheduleTests (node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (node_modules/@jest/core/build/cli/index.js:173:3)
+
+  ● updates question text only for targeted question
+
+    TestingLibraryElementError: Found multiple elements with the role "button" and name `/add question/i`
+
+    Here are the matching elements:
+
+    Ignored nodes: comments, script, style
+    [36m<button[39m
+      [33maria-label[39m=[32m"Add question 1"[39m
+      [33mclass[39m=[32m"button button-secondary"[39m
+      [33mtype[39m=[32m"button"[39m
+    [36m>[39m
+      [0mAdd[0m
+    [36m</button>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<button[39m
+      [33mclass[39m=[32m"button button-secondary"[39m
+      [33mtype[39m=[32m"button"[39m
+    [36m>[39m
+      [0mAdd question[0m
+    [36m</button>[39m
+
+    (If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, `getAllByText`, or `findAllByText`)).
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"page page-home"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"landing-shell"[39m
+          [36m>[39m
+            [36m<section[39m
+              [33mclass[39m=[32m"hero-card"[39m
+            [36m>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mHOST TOOLS[0m
+              [36m</p>[39m
+              [36m<h1>[39m
+                [0mCreate quiz[0m
+              [36m</h1>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"hero-copy"[39m
+              [36m>[39m
+                [0mBuild and publish new quizzes from this protected workspace.[0m
+              [36m</p>[39m
+              [36m<form[39m
+                [33mclass[39m=[32m"create-quiz-form"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33maria-label[39m=[32m"Create quiz steps"[39m
+                  [33mclass[39m=[32m"accordion-group"[39m
+                [36m>[39m
+                  [36m<section[39m
+                    [33mclass[39m=[32m"accordion-item"[39m
+                  [36m>[39m
+                    [36m<button[39m
+                      [33maria-expanded[39m=[32m"false"[39m
+                      [33mclass[39m=[32m"accordion-trigger"[39m
+                      [33mtype[39m=[32m"button"[39m
+                    [36m>[39m
+                      [0mQuiz settings[0m
+                    [36m</button>[39m
+                  [36m</section>[39m
+                  [36m<section[39m
+                    [33mclass[39m=[32m"accordion-item"[39m
+                  [36m>[39m
+                    [36m<button[39m
+                      [33maria-expanded[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"accordion-trigger"[39m
+                      [33mtype[39m=[32m"button"[39m
+                    [36m>[39m
+                      [0mQuestions[0m
+                    [36m</button>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"accordion-content"[39m
+                    [36m>[39m
+                      [36m<div[39m
+                        [33maria-label[39m=[32m"Quiz questions"[39m
+                        [33mclass[39m=[32m"quiz-questions"[39m
+                      [36m>[39m
+                        [36m<div[39m
+                          [33mclass[39m=[32m"quiz-question-card"[39m
+                        [36m>[39m
+                          [36m<label[39m
+                            [33mfor[39m=[32m"question-text-1"[39m
+                          [36m>[39m
+                            [0mQuestion[0m
+                          [36m</label>[39m
+                          [36m<div[39m
+                            [33mclass[39m=[32m"quiz-question-input-row"[39m
+                          [36m>[39m
+                            [36m<input[39m
+                              [33mclass[39m=[32m""[39m
+                              [33mid[39m=[32m"question-text-1"[39m
+                              [33mname[39m=[32m"question-text-1"[39m
+                              [33mplaceholder[39m=[32m"Type your question"[39m
+                              [33mtype[39m=[32m"text"[39m
+                              [33mvalue[39m=[32m""[39m
+                            [36m/>[39m
+                            [36m<label[39m
+                              [33maria-label[39m=[32m"Upload image for question 1"[39m
+                              [33mclass[39m=[32m"question-image-button"[39m
+                              [33mfor[39m=[32m"question-image-1"[39m
+                              [33mtitle[39m=[32m"Upload image"[39m
+                            [36m>[39m
+                              [36m<span[39m
+                                [33maria-hidden[39m=[32m"true"[39m
+                              [36m>[39m
+                                [0m↑[0m
+                              [36m</span>[39m
+                            [36m</label>[39m
+                          [36m</div>[39m
+                          [36m<input[39m
+                            [33maccept[39m=[32m"image/*"[39m
+                            [33maria-label[39m=[32m"Question image 1"[39m
+                            [33mclass[39m=[32m"question-image-input-hidden"[39m
+                            [33mid[39m=[32m"question-image-1"[39m
+                            [33mname[39m=[32m"question-image-1"[39m
+                            [33mtype[39m=[32m"file"[39m
+                          [36m/>[39m
+                          [36m<div[39m
+                            [33maria-label[39m=[32m"Options for question 1"[39m
+                            [33mclass[39m=[32m"quiz-options-grid"[39m
+                          [36m>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 1 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-1"[39m
+                                  [33mname[39m=[32m"option-text-1-1"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 1 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-1"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 1 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-1"[39m
+                                [33mname[39m=[32m"option-image-1-1"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-1"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 1 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-1"[39m
+                                  [33mname[39m=[32m"correct-option-1-1"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 2 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-2"[39m
+                                  [33mname[39m=[32m"option-text-1-2"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 2 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-2"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 2 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-2"[39m
+                                [33mname[39m=[32m"option-image-1-2"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-2"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 2 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-2"[39m
+                                  [33mname[39m=[32m"correct-option-1-2"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 3 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-3"[39m
+                                  [33mname[39m=[32m"option-text-1-3"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 3 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-3"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 3 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-3"[39m
+                                [33mname[39m=[32m"option-image-1-3"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-3"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 3 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-3"[39m
+                                  [33mname[39m=[32m"correct-option-1-3"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 4 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-4"[39m
+                                  [33mname[39m=[32m"option-text-1-4"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 4 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-4"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 4 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-4"[39m
+                                [33mname[39m=[32m"option-image-1-4"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-4"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 4 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-4"[39m
+                                  [33mname[39m=[32m"correct-option-1-4"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                          [36m</div>[39m
+                          [36m<fieldset[39m
+                            [33mclass[39m=[32m"quiz-time-limit-group"[39m
+                          [36m>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-time-row"[39m
+                            [36m>[39m
+                              [36m<legend>[39m
+                                [0mDifficulty[0m
+                                [0m [0m
+                                [0m1[0m
+                              [36m</legend>[39m
+                              [36m<div[39m
+                                [33maria-label[39m=[32m"Difficulty 1"[39m
+                                [33mclass[39m=[32m"segmented-radio segmented-radio-compact"[39m
+                                [33mrole[39m=[32m"radiogroup"[39m
+                              [36m>[39m
+                                [36m<label[39m
+                                  [33mclass[39m=[32m"segmented-radio-option"[39m
+                                [36m>[39m
+                                  [36m<input[39m
+                                    [33mname[39m=[32m"question-difficulty-1"[39m
+                                    [33mtype[39m=[32m"radio"[39m
+                                    [33mvalue[39m=[32m"Easy"[39m
+                                  [36m/>[39m
+                                  [36m<span[39m
+                                    [33mclass[39m=[32m"segmented-radio-label"[39m
+                                  [36m>[39m
+                                    [0mEasy[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                                [36m<label[39m
+                                  [33mclass[39m=[32m"segmented-radio-option is-selected"[39m
+                                [36m>[39m
+                                  [36m<input[39m
+                                    [33mchecked[39m=[32m""[39m
+                                    [33mname[39m=[32m"question-difficulty-1"[39m
+                                    [33mtype[39m=[32m"radio"[39m
+                                    [33mvalue[39m=[32m"Medium"[39m
+                                  [36m/>[39m
+                                  [36m<span[39m
+                                    [33mclass[39m=[32m"segmented-radio-label"[39m
+                                  [36m>[39m
+                                    [0mMedium[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                                [36m<label[39m
+                                  [33mclass[39m=[32m"segmented-radio-option"[39m
+                                [36m>[39m
+                                  [36m<input[39m
+                                    [33mname[39m=[32m"question-difficulty-1"[39m
+                                    [33mtype[39m=[32m"radio"[39m
+                                    [33mvalue[39m=[32m"Hard"[39m
+                                  [36m/>[39m
+                                  [36m<span[39m
+                                    [33mclass[39m=[32m"segmented-radio-label"[39m
+                                  [36m>[39m
+                                    [0mHard[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                            [36m</div>[39m
+                          [36m</fieldset>[39m
+                          [36m<button[39m
+                            [33maria-label[39m=[32m"Add question 1"[39m
+                            [33mclass[39m=[32m"button button-secondary"[39m
+                            [33mtype[39m=[32m"button"[39m
+                          [36m>[39m
+                            [0mAdd[0m
+                          [36m</button>[39m
+                        [36m</div>[39m
+                      [36m</div>[39m
+                      [36m<div[39m
+                        [33mclass[39m=[32m"create-quiz-actions"[39m
+                      [36m>[39m
+                        [36m<button[39m
+                          [33mclass[39m=[32m"button button-secondary"[39m
+                          [33mtype[39m=[32m"button"[39m
+                        [36m>[39m
+                          [0mAdd question[0m
+                        [36m</button>[39m
+                        [36m<button[39m
+                          [33mclass[39m=[32m"button button-secondary"[39m
+                          [33mtype[39m=[32m"button"[39m
+                        [36m>[39m
+                          [0mContinue to publish[0m
+                        [36m</button>[39m
+                      [36m</div>[39m
+                    [36m</div>[39m
+                  [36m</section>[39m
+                  [36m<section[39m
+                    [33mclass[39m=[32m"accordion-item"[39m
+                  [36m>[39m
+                    [36m<button[39m
+                      [33maria-expanded[39m=[32m"false"[39m
+                      [33mclass[39m=[32m"accordion-trigger"[39m
+                      [33mtype[39m=[32m"button"[39m
+                    [36m>[39m
+                      [0mPublish[0m
+                    [36m</button>[39m
+                  [36m</section>[39m
+                [36m</div>[39m
+              [36m</form>[39m
+            [36m</section>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+    [0m [90m 107 |[39m   fillSettings()[33m;[39m
+     [90m 108 |[39m   fireEvent[33m.[39mclick(screen[33m.[39mgetByRole([32m'button'[39m[33m,[39m { name[33m:[39m [35m/continue to questions/i[39m }))[33m;[39m
+    [31m[1m>[22m[39m[90m 109 |[39m   fireEvent[33m.[39mclick(screen[33m.[39mgetByRole([32m'button'[39m[33m,[39m { name[33m:[39m [35m/add question/i[39m }))[33m;[39m
+     [90m     |[39m                          [31m[1m^[22m[39m
+     [90m 110 |[39m
+     [90m 111 |[39m   fireEvent[33m.[39mchange(screen[33m.[39mgetAllByLabelText([35m/^question$/i[39m)[[35m1[39m][33m,[39m {
+     [90m 112 |[39m     target[33m:[39m { value[33m:[39m [32m'Second question prompt'[39m }[33m,[39m[0m
+
+      at Object.getElementError (node_modules/@testing-library/dom/dist/config.js:37:19)
+      at getElementError (node_modules/@testing-library/dom/dist/query-helpers.js:20:35)
+      at getMultipleElementsFoundError (node_modules/@testing-library/dom/dist/query-helpers.js:23:10)
+      at node_modules/@testing-library/dom/dist/query-helpers.js:55:13
+      at getByRole (node_modules/@testing-library/dom/dist/query-helpers.js:95:19)
+      at Object.<anonymous> (src/components/pages/CreateQuizPage.test.js:109:26)
+      at TestScheduler.scheduleTests (node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (node_modules/@jest/core/build/cli/index.js:173:3)
+
+  ● updates question image only for targeted question
+
+    TestingLibraryElementError: Found multiple elements with the role "button" and name `/add question/i`
+
+    Here are the matching elements:
+
+    Ignored nodes: comments, script, style
+    [36m<button[39m
+      [33maria-label[39m=[32m"Add question 1"[39m
+      [33mclass[39m=[32m"button button-secondary"[39m
+      [33mtype[39m=[32m"button"[39m
+    [36m>[39m
+      [0mAdd[0m
+    [36m</button>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<button[39m
+      [33mclass[39m=[32m"button button-secondary"[39m
+      [33mtype[39m=[32m"button"[39m
+    [36m>[39m
+      [0mAdd question[0m
+    [36m</button>[39m
+
+    (If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, `getAllByText`, or `findAllByText`)).
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"page page-home"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"landing-shell"[39m
+          [36m>[39m
+            [36m<section[39m
+              [33mclass[39m=[32m"hero-card"[39m
+            [36m>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mHOST TOOLS[0m
+              [36m</p>[39m
+              [36m<h1>[39m
+                [0mCreate quiz[0m
+              [36m</h1>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"hero-copy"[39m
+              [36m>[39m
+                [0mBuild and publish new quizzes from this protected workspace.[0m
+              [36m</p>[39m
+              [36m<form[39m
+                [33mclass[39m=[32m"create-quiz-form"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33maria-label[39m=[32m"Create quiz steps"[39m
+                  [33mclass[39m=[32m"accordion-group"[39m
+                [36m>[39m
+                  [36m<section[39m
+                    [33mclass[39m=[32m"accordion-item"[39m
+                  [36m>[39m
+                    [36m<button[39m
+                      [33maria-expanded[39m=[32m"false"[39m
+                      [33mclass[39m=[32m"accordion-trigger"[39m
+                      [33mtype[39m=[32m"button"[39m
+                    [36m>[39m
+                      [0mQuiz settings[0m
+                    [36m</button>[39m
+                  [36m</section>[39m
+                  [36m<section[39m
+                    [33mclass[39m=[32m"accordion-item"[39m
+                  [36m>[39m
+                    [36m<button[39m
+                      [33maria-expanded[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"accordion-trigger"[39m
+                      [33mtype[39m=[32m"button"[39m
+                    [36m>[39m
+                      [0mQuestions[0m
+                    [36m</button>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"accordion-content"[39m
+                    [36m>[39m
+                      [36m<div[39m
+                        [33maria-label[39m=[32m"Quiz questions"[39m
+                        [33mclass[39m=[32m"quiz-questions"[39m
+                      [36m>[39m
+                        [36m<div[39m
+                          [33mclass[39m=[32m"quiz-question-card"[39m
+                        [36m>[39m
+                          [36m<label[39m
+                            [33mfor[39m=[32m"question-text-1"[39m
+                          [36m>[39m
+                            [0mQuestion[0m
+                          [36m</label>[39m
+                          [36m<div[39m
+                            [33mclass[39m=[32m"quiz-question-input-row"[39m
+                          [36m>[39m
+                            [36m<input[39m
+                              [33mclass[39m=[32m""[39m
+                              [33mid[39m=[32m"question-text-1"[39m
+                              [33mname[39m=[32m"question-text-1"[39m
+                              [33mplaceholder[39m=[32m"Type your question"[39m
+                              [33mtype[39m=[32m"text"[39m
+                              [33mvalue[39m=[32m""[39m
+                            [36m/>[39m
+                            [36m<label[39m
+                              [33maria-label[39m=[32m"Upload image for question 1"[39m
+                              [33mclass[39m=[32m"question-image-button"[39m
+                              [33mfor[39m=[32m"question-image-1"[39m
+                              [33mtitle[39m=[32m"Upload image"[39m
+                            [36m>[39m
+                              [36m<span[39m
+                                [33maria-hidden[39m=[32m"true"[39m
+                              [36m>[39m
+                                [0m↑[0m
+                              [36m</span>[39m
+                            [36m</label>[39m
+                          [36m</div>[39m
+                          [36m<input[39m
+                            [33maccept[39m=[32m"image/*"[39m
+                            [33maria-label[39m=[32m"Question image 1"[39m
+                            [33mclass[39m=[32m"question-image-input-hidden"[39m
+                            [33mid[39m=[32m"question-image-1"[39m
+                            [33mname[39m=[32m"question-image-1"[39m
+                            [33mtype[39m=[32m"file"[39m
+                          [36m/>[39m
+                          [36m<div[39m
+                            [33maria-label[39m=[32m"Options for question 1"[39m
+                            [33mclass[39m=[32m"quiz-options-grid"[39m
+                          [36m>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 1 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-1"[39m
+                                  [33mname[39m=[32m"option-text-1-1"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 1 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-1"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 1 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-1"[39m
+                                [33mname[39m=[32m"option-image-1-1"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-1"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 1 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-1"[39m
+                                  [33mname[39m=[32m"correct-option-1-1"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 2 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-2"[39m
+                                  [33mname[39m=[32m"option-text-1-2"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 2 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-2"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 2 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-2"[39m
+                                [33mname[39m=[32m"option-image-1-2"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-2"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 2 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-2"[39m
+                                  [33mname[39m=[32m"correct-option-1-2"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 3 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-3"[39m
+                                  [33mname[39m=[32m"option-text-1-3"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 3 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-3"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 3 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-3"[39m
+                                [33mname[39m=[32m"option-image-1-3"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-3"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 3 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-3"[39m
+                                  [33mname[39m=[32m"correct-option-1-3"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 4 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-4"[39m
+                                  [33mname[39m=[32m"option-text-1-4"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 4 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-4"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 4 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-4"[39m
+                                [33mname[39m=[32m"option-image-1-4"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-4"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 4 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-4"[39m
+                                  [33mname[39m=[32m"correct-option-1-4"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                          [36m</div>[39m
+                          [36m<fieldset[39m
+                            [33mclass[39m=[32m"quiz-time-limit-group"[39m
+                          [36m>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-time-row"[39m
+                            [36m>[39m
+                              [36m<legend>[39m
+                                [0mDifficulty[0m
+                                [0m [0m
+                                [0m1[0m
+                              [36m</legend>[39m
+                              [36m<div[39m
+                                [33maria-label[39m=[32m"Difficulty 1"[39m
+                                [33mclass[39m=[32m"segmented-radio segmented-radio-compact"[39m
+                                [33mrole[39m=[32m"radiogroup"[39m
+                              [36m>[39m
+                                [36m<label[39m
+                                  [33mclass[39m=[32m"segmented-radio-option"[39m
+                                [36m>[39m
+                                  [36m<input[39m
+                                    [33mname[39m=[32m"question-difficulty-1"[39m
+                                    [33mtype[39m=[32m"radio"[39m
+                                    [33mvalue[39m=[32m"Easy"[39m
+                                  [36m/>[39m
+                                  [36m<span[39m
+                                    [33mclass[39m=[32m"segmented-radio-label"[39m
+                                  [36m>[39m
+                                    [0mEasy[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                                [36m<label[39m
+                                  [33mclass[39m=[32m"segmented-radio-option is-selected"[39m
+                                [36m>[39m
+                                  [36m<input[39m
+                                    [33mchecked[39m=[32m""[39m
+                                    [33mname[39m=[32m"question-difficulty-1"[39m
+                                    [33mtype[39m=[32m"radio"[39m
+                                    [33mvalue[39m=[32m"Medium"[39m
+                                  [36m/>[39m
+                                  [36m<span[39m
+                                    [33mclass[39m=[32m"segmented-radio-label"[39m
+                                  [36m>[39m
+                                    [0mMedium[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                                [36m<label[39m
+                                  [33mclass[39m=[32m"segmented-radio-option"[39m
+                                [36m>[39m
+                                  [36m<input[39m
+                                    [33mname[39m=[32m"question-difficulty-1"[39m
+                                    [33mtype[39m=[32m"radio"[39m
+                                    [33mvalue[39m=[32m"Hard"[39m
+                                  [36m/>[39m
+                                  [36m<span[39m
+                                    [33mclass[39m=[32m"segmented-radio-label"[39m
+                                  [36m>[39m
+                                    [0mHard[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                            [36m</div>[39m
+                          [36m</fieldset>[39m
+                          [36m<button[39m
+                            [33maria-label[39m=[32m"Add question 1"[39m
+                            [33mclass[39m=[32m"button button-secondary"[39m
+                            [33mtype[39m=[32m"button"[39m
+                          [36m>[39m
+                            [0mAdd[0m
+                          [36m</button>[39m
+                        [36m</div>[39m
+                      [36m</div>[39m
+                      [36m<div[39m
+                        [33mclass[39m=[32m"create-quiz-actions"[39m
+                      [36m>[39m
+                        [36m<button[39m
+                          [33mclass[39m=[32m"button button-secondary"[39m
+                          [33mtype[39m=[32m"button"[39m
+                        [36m>[39m
+                          [0mAdd question[0m
+                        [36m</button>[39m
+                        [36m<button[39m
+                          [33mclass[39m=[32m"button button-secondary"[39m
+                          [33mtype[39m=[32m"button"[39m
+                        [36m>[39m
+                          [0mContinue to publish[0m
+                        [36m</button>[39m
+                      [36m</div>[39m
+                    [36m</div>[39m
+                  [36m</section>[39m
+                  [36m<section[39m
+                    [33mclass[39m=[32m"accordion-item"[39m
+                  [36m>[39m
+                    [36m<button[39m
+                      [33maria-expanded[39m=[32m"false"[39m
+                      [33mclass[39m=[32m"accordion-trigger"[39m
+                      [33mtype[39m=[32m"button"[39m
+                    [36m>[39m
+                      [0mPublish[0m
+                    [36m</button>[39m
+                  [36m</section>[39m
+                [36m</div>[39m
+              [36m</form>[39m
+            [36m</section>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+    [0m [90m 130 |[39m   fillSettings()[33m;[39m
+     [90m 131 |[39m   fireEvent[33m.[39mclick(screen[33m.[39mgetByRole([32m'button'[39m[33m,[39m { name[33m:[39m [35m/continue to questions/i[39m }))[33m;[39m
+    [31m[1m>[22m[39m[90m 132 |[39m   fireEvent[33m.[39mclick(screen[33m.[39mgetByRole([32m'button'[39m[33m,[39m { name[33m:[39m [35m/add question/i[39m }))[33m;[39m
+     [90m     |[39m                          [31m[1m^[22m[39m
+     [90m 133 |[39m
+     [90m 134 |[39m   [36mconst[39m questionImage [33m=[39m [36mnew[39m [33mFile[39m([[32m'q2 image'[39m][33m,[39m [32m'question-2.png'[39m[33m,[39m { type[33m:[39m [32m'image/png'[39m })[33m;[39m
+     [90m 135 |[39m   fireEvent[33m.[39mchange(screen[33m.[39mgetByLabelText([35m/question image 2/i[39m)[33m,[39m { target[33m:[39m { files[33m:[39m [questionImage] } })[33m;[39m[0m
+
+      at Object.getElementError (node_modules/@testing-library/dom/dist/config.js:37:19)
+      at getElementError (node_modules/@testing-library/dom/dist/query-helpers.js:20:35)
+      at getMultipleElementsFoundError (node_modules/@testing-library/dom/dist/query-helpers.js:23:10)
+      at node_modules/@testing-library/dom/dist/query-helpers.js:55:13
+      at getByRole (node_modules/@testing-library/dom/dist/query-helpers.js:95:19)
+      at Object.<anonymous> (src/components/pages/CreateQuizPage.test.js:132:26)
+      at TestScheduler.scheduleTests (node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (node_modules/@jest/core/build/cli/index.js:173:3)
+
+  ● updates option image only for targeted question
+
+    TestingLibraryElementError: Found multiple elements with the role "button" and name `/add question/i`
+
+    Here are the matching elements:
+
+    Ignored nodes: comments, script, style
+    [36m<button[39m
+      [33maria-label[39m=[32m"Add question 1"[39m
+      [33mclass[39m=[32m"button button-secondary"[39m
+      [33mtype[39m=[32m"button"[39m
+    [36m>[39m
+      [0mAdd[0m
+    [36m</button>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<button[39m
+      [33mclass[39m=[32m"button button-secondary"[39m
+      [33mtype[39m=[32m"button"[39m
+    [36m>[39m
+      [0mAdd question[0m
+    [36m</button>[39m
+
+    (If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, `getAllByText`, or `findAllByText`)).
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"page page-home"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"landing-shell"[39m
+          [36m>[39m
+            [36m<section[39m
+              [33mclass[39m=[32m"hero-card"[39m
+            [36m>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mHOST TOOLS[0m
+              [36m</p>[39m
+              [36m<h1>[39m
+                [0mCreate quiz[0m
+              [36m</h1>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"hero-copy"[39m
+              [36m>[39m
+                [0mBuild and publish new quizzes from this protected workspace.[0m
+              [36m</p>[39m
+              [36m<form[39m
+                [33mclass[39m=[32m"create-quiz-form"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33maria-label[39m=[32m"Create quiz steps"[39m
+                  [33mclass[39m=[32m"accordion-group"[39m
+                [36m>[39m
+                  [36m<section[39m
+                    [33mclass[39m=[32m"accordion-item"[39m
+                  [36m>[39m
+                    [36m<button[39m
+                      [33maria-expanded[39m=[32m"false"[39m
+                      [33mclass[39m=[32m"accordion-trigger"[39m
+                      [33mtype[39m=[32m"button"[39m
+                    [36m>[39m
+                      [0mQuiz settings[0m
+                    [36m</button>[39m
+                  [36m</section>[39m
+                  [36m<section[39m
+                    [33mclass[39m=[32m"accordion-item"[39m
+                  [36m>[39m
+                    [36m<button[39m
+                      [33maria-expanded[39m=[32m"true"[39m
+                      [33mclass[39m=[32m"accordion-trigger"[39m
+                      [33mtype[39m=[32m"button"[39m
+                    [36m>[39m
+                      [0mQuestions[0m
+                    [36m</button>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"accordion-content"[39m
+                    [36m>[39m
+                      [36m<div[39m
+                        [33maria-label[39m=[32m"Quiz questions"[39m
+                        [33mclass[39m=[32m"quiz-questions"[39m
+                      [36m>[39m
+                        [36m<div[39m
+                          [33mclass[39m=[32m"quiz-question-card"[39m
+                        [36m>[39m
+                          [36m<label[39m
+                            [33mfor[39m=[32m"question-text-1"[39m
+                          [36m>[39m
+                            [0mQuestion[0m
+                          [36m</label>[39m
+                          [36m<div[39m
+                            [33mclass[39m=[32m"quiz-question-input-row"[39m
+                          [36m>[39m
+                            [36m<input[39m
+                              [33mclass[39m=[32m""[39m
+                              [33mid[39m=[32m"question-text-1"[39m
+                              [33mname[39m=[32m"question-text-1"[39m
+                              [33mplaceholder[39m=[32m"Type your question"[39m
+                              [33mtype[39m=[32m"text"[39m
+                              [33mvalue[39m=[32m""[39m
+                            [36m/>[39m
+                            [36m<label[39m
+                              [33maria-label[39m=[32m"Upload image for question 1"[39m
+                              [33mclass[39m=[32m"question-image-button"[39m
+                              [33mfor[39m=[32m"question-image-1"[39m
+                              [33mtitle[39m=[32m"Upload image"[39m
+                            [36m>[39m
+                              [36m<span[39m
+                                [33maria-hidden[39m=[32m"true"[39m
+                              [36m>[39m
+                                [0m↑[0m
+                              [36m</span>[39m
+                            [36m</label>[39m
+                          [36m</div>[39m
+                          [36m<input[39m
+                            [33maccept[39m=[32m"image/*"[39m
+                            [33maria-label[39m=[32m"Question image 1"[39m
+                            [33mclass[39m=[32m"question-image-input-hidden"[39m
+                            [33mid[39m=[32m"question-image-1"[39m
+                            [33mname[39m=[32m"question-image-1"[39m
+                            [33mtype[39m=[32m"file"[39m
+                          [36m/>[39m
+                          [36m<div[39m
+                            [33maria-label[39m=[32m"Options for question 1"[39m
+                            [33mclass[39m=[32m"quiz-options-grid"[39m
+                          [36m>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 1 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-1"[39m
+                                  [33mname[39m=[32m"option-text-1-1"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 1 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-1"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 1 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-1"[39m
+                                [33mname[39m=[32m"option-image-1-1"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-1"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 1 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-1"[39m
+                                  [33mname[39m=[32m"correct-option-1-1"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 2 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-2"[39m
+                                  [33mname[39m=[32m"option-text-1-2"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 2 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-2"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 2 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-2"[39m
+                                [33mname[39m=[32m"option-image-1-2"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-2"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 2 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-2"[39m
+                                  [33mname[39m=[32m"correct-option-1-2"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 3 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-3"[39m
+                                  [33mname[39m=[32m"option-text-1-3"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 3 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-3"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 3 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-3"[39m
+                                [33mname[39m=[32m"option-image-1-3"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-3"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 3 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-3"[39m
+                                  [33mname[39m=[32m"correct-option-1-3"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-option-card"[39m
+                            [36m>[39m
+                              [36m<p[39m
+                                [33mclass[39m=[32m"quiz-option-title"[39m
+                              [36m>[39m
+                                [0mOption[0m
+                              [36m</p>[39m
+                              [36m<div[39m
+                                [33mclass[39m=[32m"quiz-question-input-row"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Option text 4 1"[39m
+                                  [33mclass[39m=[32m""[39m
+                                  [33mid[39m=[32m"option-text-1-4"[39m
+                                  [33mname[39m=[32m"option-text-1-4"[39m
+                                  [33mplaceholder[39m=[32m"Type option"[39m
+                                  [33mtype[39m=[32m"text"[39m
+                                  [33mvalue[39m=[32m""[39m
+                                [36m/>[39m
+                                [36m<label[39m
+                                  [33maria-label[39m=[32m"Upload image for option 4 question 1"[39m
+                                  [33mclass[39m=[32m"question-image-button"[39m
+                                  [33mfor[39m=[32m"option-image-1-4"[39m
+                                  [33mtitle[39m=[32m"Upload image"[39m
+                                [36m>[39m
+                                  [36m<span[39m
+                                    [33maria-hidden[39m=[32m"true"[39m
+                                  [36m>[39m
+                                    [0m↑[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                              [36m<input[39m
+                                [33maccept[39m=[32m"image/*"[39m
+                                [33maria-label[39m=[32m"Option image 4 1"[39m
+                                [33mclass[39m=[32m"question-image-input-hidden"[39m
+                                [33mid[39m=[32m"option-image-1-4"[39m
+                                [33mname[39m=[32m"option-image-1-4"[39m
+                                [33mtype[39m=[32m"file"[39m
+                              [36m/>[39m
+                              [36m<label[39m
+                                [33mclass[39m=[32m"quiz-correct-toggle"[39m
+                                [33mfor[39m=[32m"correct-option-1-4"[39m
+                              [36m>[39m
+                                [36m<input[39m
+                                  [33maria-label[39m=[32m"Correct answer 4 1"[39m
+                                  [33mid[39m=[32m"correct-option-1-4"[39m
+                                  [33mname[39m=[32m"correct-option-1-4"[39m
+                                  [33mtype[39m=[32m"checkbox"[39m
+                                [36m/>[39m
+                                [0mCorrect answer[0m
+                              [36m</label>[39m
+                            [36m</div>[39m
+                          [36m</div>[39m
+                          [36m<fieldset[39m
+                            [33mclass[39m=[32m"quiz-time-limit-group"[39m
+                          [36m>[39m
+                            [36m<div[39m
+                              [33mclass[39m=[32m"quiz-time-row"[39m
+                            [36m>[39m
+                              [36m<legend>[39m
+                                [0mDifficulty[0m
+                                [0m [0m
+                                [0m1[0m
+                              [36m</legend>[39m
+                              [36m<div[39m
+                                [33maria-label[39m=[32m"Difficulty 1"[39m
+                                [33mclass[39m=[32m"segmented-radio segmented-radio-compact"[39m
+                                [33mrole[39m=[32m"radiogroup"[39m
+                              [36m>[39m
+                                [36m<label[39m
+                                  [33mclass[39m=[32m"segmented-radio-option"[39m
+                                [36m>[39m
+                                  [36m<input[39m
+                                    [33mname[39m=[32m"question-difficulty-1"[39m
+                                    [33mtype[39m=[32m"radio"[39m
+                                    [33mvalue[39m=[32m"Easy"[39m
+                                  [36m/>[39m
+                                  [36m<span[39m
+                                    [33mclass[39m=[32m"segmented-radio-label"[39m
+                                  [36m>[39m
+                                    [0mEasy[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                                [36m<label[39m
+                                  [33mclass[39m=[32m"segmented-radio-option is-selected"[39m
+                                [36m>[39m
+                                  [36m<input[39m
+                                    [33mchecked[39m=[32m""[39m
+                                    [33mname[39m=[32m"question-difficulty-1"[39m
+                                    [33mtype[39m=[32m"radio"[39m
+                                    [33mvalue[39m=[32m"Medium"[39m
+                                  [36m/>[39m
+                                  [36m<span[39m
+                                    [33mclass[39m=[32m"segmented-radio-label"[39m
+                                  [36m>[39m
+                                    [0mMedium[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                                [36m<label[39m
+                                  [33mclass[39m=[32m"segmented-radio-option"[39m
+                                [36m>[39m
+                                  [36m<input[39m
+                                    [33mname[39m=[32m"question-difficulty-1"[39m
+                                    [33mtype[39m=[32m"radio"[39m
+                                    [33mvalue[39m=[32m"Hard"[39m
+                                  [36m/>[39m
+                                  [36m<span[39m
+                                    [33mclass[39m=[32m"segmented-radio-label"[39m
+                                  [36m>[39m
+                                    [0mHard[0m
+                                  [36m</span>[39m
+                                [36m</label>[39m
+                              [36m</div>[39m
+                            [36m</div>[39m
+                          [36m</fieldset>[39m
+                          [36m<button[39m
+                            [33maria-label[39m=[32m"Add question 1"[39m
+                            [33mclass[39m=[32m"button button-secondary"[39m
+                            [33mtype[39m=[32m"button"[39m
+                          [36m>[39m
+                            [0mAdd[0m
+                          [36m</button>[39m
+                        [36m</div>[39m
+                      [36m</div>[39m
+                      [36m<div[39m
+                        [33mclass[39m=[32m"create-quiz-actions"[39m
+                      [36m>[39m
+                        [36m<button[39m
+                          [33mclass[39m=[32m"button button-secondary"[39m
+                          [33mtype[39m=[32m"button"[39m
+                        [36m>[39m
+                          [0mAdd question[0m
+                        [36m</button>[39m
+                        [36m<button[39m
+                          [33mclass[39m=[32m"button button-secondary"[39m
+                          [33mtype[39m=[32m"button"[39m
+                        [36m>[39m
+                          [0mContinue to publish[0m
+                        [36m</button>[39m
+                      [36m</div>[39m
+                    [36m</div>[39m
+                  [36m</section>[39m
+                  [36m<section[39m
+                    [33mclass[39m=[32m"accordion-item"[39m
+                  [36m>[39m
+                    [36m<button[39m
+                      [33maria-expanded[39m=[32m"false"[39m
+                      [33mclass[39m=[32m"accordion-trigger"[39m
+                      [33mtype[39m=[32m"button"[39m
+                    [36m>[39m
+                      [0mPublish[0m
+                    [36m</button>[39m
+                  [36m</section>[39m
+                [36m</div>[39m
+              [36m</form>[39m
+            [36m</section>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+    [0m [90m 144 |[39m   fillSettings()[33m;[39m
+     [90m 145 |[39m   fireEvent[33m.[39mclick(screen[33m.[39mgetByRole([32m'button'[39m[33m,[39m { name[33m:[39m [35m/continue to questions/i[39m }))[33m;[39m
+    [31m[1m>[22m[39m[90m 146 |[39m   fireEvent[33m.[39mclick(screen[33m.[39mgetByRole([32m'button'[39m[33m,[39m { name[33m:[39m [35m/add question/i[39m }))[33m;[39m
+     [90m     |[39m                          [31m[1m^[22m[39m
+     [90m 147 |[39m
+     [90m 148 |[39m   [36mconst[39m optionImage [33m=[39m [36mnew[39m [33mFile[39m([[32m'option image'[39m][33m,[39m [32m'option-2-2.png'[39m[33m,[39m { type[33m:[39m [32m'image/png'[39m })[33m;[39m
+     [90m 149 |[39m   fireEvent[33m.[39mchange(screen[33m.[39mgetByLabelText([35m/option image 2 2/i[39m)[33m,[39m { target[33m:[39m { files[33m:[39m [optionImage] } })[33m;[39m[0m
+
+      at Object.getElementError (node_modules/@testing-library/dom/dist/config.js:37:19)
+      at getElementError (node_modules/@testing-library/dom/dist/query-helpers.js:20:35)
+      at getMultipleElementsFoundError (node_modules/@testing-library/dom/dist/query-helpers.js:23:10)
+      at node_modules/@testing-library/dom/dist/query-helpers.js:55:13
+      at getByRole (node_modules/@testing-library/dom/dist/query-helpers.js:95:19)
+      at Object.<anonymous> (src/components/pages/CreateQuizPage.test.js:146:26)
+      at TestScheduler.scheduleTests (node_modules/@jest/core/build/TestScheduler.js:333:13)
+      at runJest (node_modules/@jest/core/build/runJest.js:404:19)
+      at _run10000 (node_modules/@jest/core/build/cli/index.js:320:7)
+      at runCLI (node_modules/@jest/core/build/cli/index.js:173:3)
+
+Test Suites: 1 failed, 1 total
+Tests:       4 failed, 17 passed, 21 total
+Snapshots:   0 total
+Time:        1.369 s, estimated 2 s
+Ran all test suites matching /src\/components\/pages\/CreateQuizPage.test.js/i.
