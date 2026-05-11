@@ -1,0 +1,34 @@
+{
+  "app": {
+    "name": "Do You Know",
+    "tagline": "Test Your Knowledge",
+    "version": "0.1.0"
+  },
+  "api": {
+    "baseUrl": "http://localhost:3001/api",
+    "timeout": 5000,
+    "retries": 3
+  },
+  "assets": {
+    "logoPath": "/assets/images/do-u-know-logo.png",
+    "faviconPath": "/assets/images/do-u-know-logo.png"
+  },
+  "auth": {
+    "sessionStorageKey": "doYouKnow:authUser",
+    "demoEmail": "demo@doyouknow.app",
+    "demoPassword": "QuizMaster@2026",
+    "enableRealAuth": false
+  },
+  "ui": {
+    "maxGameCodeLength": 8,
+    "defaultTimeoutMs": 5000,
+    "enableProfilePage": false,
+    "enableSettingsPage": false
+  },
+  "routes": {
+    "public": ["/", "/join", "/host", "/login"],
+    "protected": ["/dashboard", "/dashboard/create", "/dashboard/active"],
+    "redirectAfterLogin": "/dashboard",
+    "redirectAfterLogout": "/"
+  }
+}

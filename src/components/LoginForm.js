@@ -1,11 +1,15 @@
 import { useState } from 'react';
-import { DEMO_CREDENTIALS } from '../constants/demoAuth';
+import { useNavigate } from 'react-router-dom';
+import { useAuth } from '../auth/AuthContext';
+import config from '../config/config';
 import content from '../constants/content.json';
 import { Button } from './ui';
 
 const { loginForm } = content;
 
 function LoginForm({ className = '' }) {
+  const navigate = useNavigate();
+  const { login } = useAuth();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [status, setStatus] = useState({ type: 'idle', message: '' });
@@ -15,11 +19,13 @@ function LoginForm({ className = '' }) {
   const handleSubmit = (event) => {
     event.preventDefault();
 
-    if (email === DEMO_CREDENTIALS.email && password === DEMO_CREDENTIALS.password) {
+    if (email === config.demoEmail && password === config.demoPassword) {
+      login({ email, role: 'host' });
       setStatus({
         type: 'success',
         message: loginForm.messages.success,
       });
+      navigate('/dashboard');
       return;
     }
 
@@ -30,8 +36,8 @@ function LoginForm({ className = '' }) {
   };
 
   const applyDemoCredentials = () => {
-    setEmail(DEMO_CREDENTIALS.email);
-    setPassword(DEMO_CREDENTIALS.password);
+    setEmail(config.demoEmail);
+    setPassword(config.demoPassword);
     setStatus({ type: 'idle', message: '' });
   };
 
@@ -78,10 +84,10 @@ function LoginForm({ className = '' }) {
       <div className="demo-credentials" aria-label={loginForm.demoCredentials.ariaLabel}>
         <p>{loginForm.demoCredentials.title}</p>
         <p>
-          {loginForm.demoCredentials.emailPrefix} <strong>{DEMO_CREDENTIALS.email}</strong>
+          {loginForm.demoCredentials.emailPrefix} <strong>{config.demoEmail}</strong>
         </p>
         <p>
-          {loginForm.demoCredentials.passwordPrefix} <strong>{DEMO_CREDENTIALS.password}</strong>
+          {loginForm.demoCredentials.passwordPrefix} <strong>{config.demoPassword}</strong>
         </p>
       </div>
     </>
