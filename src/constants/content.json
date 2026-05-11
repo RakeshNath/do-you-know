@@ -6,7 +6,8 @@
     "menuAriaLabel": "Main menu",
     "menu": {
       "home": "Home",
-      "login": "Login",
+      "join": "Join",
+      "host": "Host",
       "offers": "Offers"
     },
     "footer": {
@@ -14,12 +15,28 @@
       "subtitle": "Designed for classrooms, teams, events, and communities."
     }
   },
+  "authLayout": {
+    "brandKicker": "ACCOUNT HUB",
+    "title": "Do You Know",
+    "subtitle": "Manage live quiz rooms, active sessions, and host tools.",
+    "menuAriaLabel": "Auth menu",
+    "menu": {
+      "dashboard": "Dashboard",
+      "createQuiz": "Create quiz",
+      "activeGames": "Active games",
+      "logout": "Logout"
+    },
+    "footer": {
+      "title": "Host workspace",
+      "subtitle": "Protected tools for account holders only."
+    }
+  },
   "home": {
     "hero": {
       "eyebrow": "DO YOU KNOW",
       "title": "Fast quizzes. Live energy. Zero boredom.",
-      "copy": "Build playful quizzes, host live game rooms, and track leaderboards in real-time.",
-      "primaryCta": "Join a quiz",
+      "copy": "Players join with a game code, while account holders host live rooms and track leaderboards in real-time.",
+      "primaryCta": "Join with code",
       "secondaryCta": "Host a game"
     },
     "offers": {
@@ -55,22 +72,40 @@
       ]
     },
     "quickLogin": {
-      "eyebrow": "LOGIN SECTION",
-      "title": "Start quickly with demo access",
-      "copy": "Use the sample credentials to test flows while you wire backend authentication."
+      "eyebrow": "JOIN SECTION",
+      "title": "Enter a game code to join instantly",
+      "copy": "Players can jump into a live room with the code shared by the host."
     },
     "cta": {
       "ariaLabel": "Final call to action",
-      "title": "Ready to run your first live quiz?",
-      "copy": "Create a game room, invite players, and turn every session into a high-energy learning challenge.",
-      "button": "Go to dedicated login page"
+      "title": "Ready to host your first live quiz?",
+      "copy": "Account holders can sign in to create game rooms and control who joins with code.",
+      "button": "Go to host page"
     }
   },
-  "loginPage": {
-    "title": "Welcome back",
-    "copy": "Sign in to continue your quiz streak. Demo credentials are included below for local setup.",
+  "hostPage": {
+    "title": "Host access",
+    "copy": "Only account holders can create and manage live quiz rooms. Sign in with a host account to continue.",
     "footerPrefix": "New here?",
     "footerLink": "Back to home"
+  },
+  "dashboardPage": {
+    "title": "Dashboard",
+    "copy": "Your protected landing page for host tools, room management, and quiz creation."
+  },
+  "createQuizPage": {
+    "title": "Create quiz",
+    "copy": "Build and publish new quizzes from this protected workspace."
+  },
+  "activeGamesPage": {
+    "title": "Active games",
+    "copy": "Monitor live rooms, current players, and quiz progress here."
+  },
+  "joinPage": {
+    "title": "Join a live quiz",
+    "copy": "Enter the game code shared by the host to join an active room from any device.",
+    "footerPrefix": "Need to host instead?",
+    "footerLink": "Go to host page"
   },
   "loginForm": {
     "emailLabel": "Email",
@@ -81,13 +116,22 @@
     "autofillButton": "Autofill demo credentials",
     "messages": {
       "success": "Login success! You can now continue wiring your real backend auth.",
-      "error": "Invalid credentials. Use the demo credentials shown below."
+      "error": "Invalid host credentials. Use the demo credentials shown below."
     },
     "demoCredentials": {
       "ariaLabel": "Demo login credentials",
       "title": "Demo login credentials",
       "emailPrefix": "Email:",
       "passwordPrefix": "Password:"
+    }
+  },
+  "joinForm": {
+    "codeLabel": "Game code",
+    "codePlaceholder": "Enter the code from your host",
+    "joinButton": "Join game",
+    "messages": {
+      "success": "Game code accepted. Waiting for the host to start the quiz.",
+      "error": "Enter a valid game code shared by the host."
     }
   }
 }

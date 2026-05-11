@@ -26,17 +26,21 @@ A modern, responsive quiz portal built with React. Join live quizzes with a game
 ```
 src/
 ├── components/
-│   ├── AppLayout.js              # Unified layout shell with context-aware nav
-│   ├── HomePage.js               # Public landing page
-│   ├── JoinPage.js               # Code-based join flow
-│   ├── LoginPage.js              # Host login page
-│   ├── DashboardPage.js          # Auth landing page (dashboard)
-│   ├── CreateQuizPage.js         # Quiz creation (protected)
-│   ├── ActiveGamesPage.js        # Active quiz rooms (protected)
-│   ├── LoginForm.js              # Host credentials form
-│   ├── JoinGameForm.js           # Game code entry form
-│   ├── ProfileDropdown.js        # User menu dropdown
-│   ├── ProtectedRoute.js         # Route guard for auth
+│   ├── layout/
+│   │   ├── AppLayout.js          # Unified layout shell with context-aware nav
+│   │   └── ProtectedRoute.js     # Route guard for auth
+│   ├── pages/
+│   │   ├── HomePage.js           # Public landing page
+│   │   ├── JoinPage.js           # Code-based join flow
+│   │   ├── LoginPage.js          # Host login page
+│   │   ├── DashboardPage.js      # Auth landing page
+│   │   ├── CreateQuizPage.js     # Quiz creation page
+│   │   └── ActiveGamesPage.js    # Active quiz rooms page
+│   ├── forms/
+│   │   ├── LoginForm.js          # Host credentials form
+│   │   └── JoinGameForm.js       # Game code entry form
+│   ├── navigation/
+│   │   └── ProfileDropdown.js    # User menu dropdown
 │   └── ui/                       # Reusable UI components
 ├── auth/
 │   ├── AuthContext.js            # Shared auth state provider
@@ -100,8 +104,31 @@ npm test
 npm run test:coverage
 
 # Build for production
-npm build
+npm run build
+
+# Run full quality gate (coverage + docs + config + structure)
+npm run quality:gate
 ```
+
+## Quality Gate
+
+One command enforces the project standards before code is committed:
+
+```bash
+npm run quality:gate
+```
+
+This validates all required checks in a single step:
+
+- 100% test coverage (threshold-enforced)
+- README completeness checks
+- Static value policy (no hardcoded protected literals outside config/constants)
+- Directory structure checks and legacy unused file detection
+
+Git hook integration:
+
+- Husky pre-commit runs `npm run quality:gate`
+- Any failing check blocks the commit automatically
 
 ## Routes
 

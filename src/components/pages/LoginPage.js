@@ -1,20 +1,20 @@
 import { Link } from 'react-router-dom';
-import LoginForm from './LoginForm';
-import content from '../constants/content.json';
+import LoginForm from '../forms/LoginForm';
+import content from '../../constants/content.json';
 
-const { loginPage } = content;
+const { hostPage } = content;
 
 function LoginPage() {
   return (
     <section className="page page-login">
       <section className="login-card">
-        <h2>{loginPage.title}</h2>
-        <p className="login-copy">{loginPage.copy}</p>
+        <h2>{hostPage.title}</h2>
+        <p className="login-copy">{hostPage.copy}</p>
 
         <LoginForm />
 
         <p className="login-footer">
-          {loginPage.footerPrefix} <Link to="/">{loginPage.footerLink}</Link>
+          {hostPage.footerPrefix} <Link to="/">{hostPage.footerLink}</Link>
         </p>
       </section>
     </section>

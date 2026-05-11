@@ -79,8 +79,8 @@ test('redirects unauthenticated dashboard access to host login', () => {
   expect(screen.getByRole('heading', { name: /host access/i })).toBeInTheDocument();
 });
 
-test('renders auth dashboard wheconfig.demoEmailhenticated', () => {
-  setAuthenticatedUser({ email: 'demo@doyouknow.app', role: 'host' });
+test('renders auth dashboard when the session is authenticated', () => {
+  setAuthenticatedUser({ email: config.demoEmail, role: 'host' });
 
   render(
     <MemoryRouter initialEntries={['/dashboard']}>
@@ -90,4 +90,28 @@ test('renders auth dashboard wheconfig.demoEmailhenticated', () => {
 
   expect(screen.getByRole('heading', { name: /dashboard/i })).toBeInTheDocument();
   expect(screen.getByLabelText(/auth menu/i)).toBeInTheDocument();
+});
+
+test('renders create quiz page for authenticated user', () => {
+  setAuthenticatedUser({ email: config.demoEmail, role: 'host' });
+
+  render(
+    <MemoryRouter initialEntries={['/dashboard/create']}>
+      <App />
+    </MemoryRouter>
+  );
+
+  expect(screen.getByRole('heading', { name: /create quiz/i })).toBeInTheDocument();
+});
+
+test('renders active games page for authenticated user', () => {
+  setAuthenticatedUser({ email: config.demoEmail, role: 'host' });
+
+  render(
+    <MemoryRouter initialEntries={['/dashboard/active']}>
+      <App />
+    </MemoryRouter>
+  );
+
+  expect(screen.getByRole('heading', { name: /active games/i })).toBeInTheDocument();
 });

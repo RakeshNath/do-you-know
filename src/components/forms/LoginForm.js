@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { useAuth } from '../auth/AuthContext';
-import config from '../config/config';
-import content from '../constants/content.json';
-import { Button } from './ui';
+import { useAuth } from '../../auth/AuthContext';
+import config from '../../config/config';
+import content from '../../constants/content.json';
+import { Button } from '../ui';
 
 const { loginForm } = content;
 

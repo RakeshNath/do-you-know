@@ -25,6 +25,23 @@
   margin: 0 auto;
 }
 
+.title-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand-logo {
+  width: clamp(60px, 7vw, 82px);
+  height: auto;
+  flex-shrink: 0;
+  filter: drop-shadow(0 6px 14px rgba(8, 20, 34, 0.35));
+}
+
+.title-text {
+  min-width: 0;
+}
+
 .brand-kicker {
   margin: 0;
   letter-spacing: 0.12em;
@@ -56,6 +73,7 @@
   gap: 10px;
   flex-wrap: wrap;
   align-items: center;
+  position: relative;
 }
 
 .menu-link {
@@ -91,6 +109,108 @@
 
 .menu-link.active::before {
   opacity: 1;
+}
+
+.menu-link-button {
+  background: transparent;
+  border: 1px solid transparent;
+  font: inherit;
+}
+
+.menu-link-button:hover,
+.menu-link-button:focus-visible {
+  background: rgba(223, 240, 238, 0.8);
+  color: #0f5d68;
+  border: 1px solid rgba(19, 122, 138, 0.25);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(15, 93, 104, 0.1);
+}
+
+.auth-menu-left {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.profile-dropdown {
+  position: relative;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.profile-button {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #2e4b63;
+  padding: 8px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 200ms ease;
+  font: inherit;
+}
+
+.profile-button:hover {
+  background: rgba(223, 240, 238, 0.8);
+  color: #0f5d68;
+  border: 1px solid rgba(19, 122, 138, 0.25);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(15, 93, 104, 0.1);
+}
+
+.profile-button:focus-visible {
+  outline: 2px solid #0f5d68;
+  outline-offset: 2px;
+}
+
+.profile-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(15, 93, 104, 0.15);
+  min-width: 180px;
+  margin-top: 8px;
+  z-index: 1000;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  color: #2e4b63;
+  text-decoration: none;
+  background: none;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+  transition: all 150ms ease;
+  width: 100%;
+  text-align: left;
+}
+
+.dropdown-item:first-child {
+  border-radius: 7px 7px 0 0;
+}
+
+.dropdown-item:last-child {
+  border-radius: 0 0 7px 7px;
+}
+
+.dropdown-item:hover {
+  background: #f5f1e7;
+  color: #0f5d68;
+}
+
+.dropdown-item svg {
+  flex-shrink: 0;
+  color: inherit;
 }
 
 .main-pane {
@@ -217,7 +337,8 @@
   gap: 10px;
 }
 
-.quick-login-section {
+.quick-login-section,
+.quick-join-section {
   background: linear-gradient(140deg, #fffdf6, #f7ffff);
   border-radius: 24px;
   padding: 28px;
@@ -228,17 +349,20 @@
   align-items: start;
 }
 
-.quick-login-copy h2 {
+.quick-login-copy h2,
+.quick-join-copy h2 {
   margin: 8px 0 10px;
   color: #17315b;
 }
 
-.quick-login-copy p {
+.quick-login-copy p,
+.quick-join-copy p {
   margin: 0;
   color: #456189;
 }
 
-.quick-login-card {
+.quick-login-card,
+.quick-join-card {
   border-radius: 16px;
   background: white;
   padding: 18px;
@@ -402,25 +526,29 @@
   color: #49628a;
 }
 
-.login-form {
+.login-form,
+.join-form {
   display: grid;
   gap: 8px;
 }
 
-.login-form label {
+.login-form label,
+.join-form label {
   margin-top: 8px;
   color: #31476b;
   font-weight: 600;
 }
 
-.login-form input {
+.login-form input,
+.join-form input {
   border: 1px solid #cad7ef;
   border-radius: 10px;
   padding: 10px 12px;
   font-size: 1rem;
 }
 
-.login-form input:focus {
+.login-form input:focus,
+.join-form input:focus {
   outline: 2px solid #95deeb;
   border-color: var(--teal);
 }
@@ -430,7 +558,8 @@
   margin-top: 14px;
 }
 
-.compact-login-form .button-block {
+.compact-login-form .button-block,
+.compact-join-form .button-block {
   margin-top: 10px;
 }
 
@@ -492,13 +621,19 @@
   }
 
   .hero-card,
+
+  .title-brand-row {
+    gap: 12px;
+  }
   .info-section,
   .quick-login-section,
+  .quick-join-section,
   .cta-band {
     padding: 24px;
   }
 
-  .quick-login-section {
+  .quick-login-section,
+  .quick-join-section {
     grid-template-columns: 1fr;
   }
 
@@ -534,6 +669,14 @@
     gap: 8px;
   }
 
+  .title-brand-row {
+    align-items: flex-start;
+  }
+
+  .brand-logo {
+    width: 56px;
+  }
+
   .menu-link {
     text-align: center;
     padding: 8px 10px;
@@ -558,7 +701,8 @@
     grid-template-columns: 1fr;
   }
 
-  .quick-login-section {
+  .quick-login-section,
+  .quick-join-section {
     grid-template-columns: 1fr;
   }
 
@@ -575,6 +719,7 @@
   .hero-card,
   .info-section,
   .quick-login-section,
+  .quick-join-section,
   .cta-band,
   .login-card {
     border-radius: 16px;

@@ -1,17 +1,32 @@
 import { Route, Routes } from 'react-router-dom';
-import HomePage from './components/HomePage';
-import LoginPage from './components/LoginPage';
-import StandardLayout from './components/StandardLayout';
+import ActiveGamesPage from './components/pages/ActiveGamesPage';
+import AppLayout from './components/layout/AppLayout';
+import CreateQuizPage from './components/pages/CreateQuizPage';
+import HomePage from './components/pages/HomePage';
+import JoinPage from './components/pages/JoinPage';
+import LoginPage from './components/pages/LoginPage';
+import DashboardPage from './components/pages/DashboardPage';
+import ProtectedRoute from './components/layout/ProtectedRoute';
+import { AuthProvider } from './auth/AuthContext';
 import './App.css';
 
 function App() {
   return (
-    <Routes>
-      <Route element={<StandardLayout />}>
-        <Route path="/" element={<HomePage />} />
-        <Route path="/login" element={<LoginPage />} />
-      </Route>
-    </Routes>
+    <AuthProvider>
+      <Routes>
+        <Route element={<AppLayout />}>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/join" element={<JoinPage />} />
+          <Route path="/host" element={<LoginPage />} />
+          <Route path="/login" element={<LoginPage />} />
+          <Route element={<ProtectedRoute />}>
+            <Route path="/dashboard" element={<DashboardPage />} />
+            <Route path="/dashboard/create" element={<CreateQuizPage />} />
+            <Route path="/dashboard/active" element={<ActiveGamesPage />} />
+          </Route>
+        </Route>
+      </Routes>
+    </AuthProvider>
   );
 }
 

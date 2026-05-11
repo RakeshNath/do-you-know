@@ -18,7 +18,12 @@
     "build": "react-scripts build",
     "test": "react-scripts test",
     "test:coverage": "react-scripts test --watchAll=false --coverage",
-    "eject": "react-scripts eject"
+    "verify:readme": "node scripts/verify-readme.js",
+    "verify:static-values": "node scripts/verify-static-values.js",
+    "verify:structure": "node scripts/verify-structure.js",
+    "quality:gate": "npm run test:coverage && npm run verify:readme && npm run verify:static-values && npm run verify:structure",
+    "eject": "react-scripts eject",
+    "prepare": "husky"
   },
   "jest": {
     "collectCoverageFrom": [
@@ -55,5 +60,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "husky": "^9.1.7"
   }
 }

@@ -1,6 +1,6 @@
-import LoginForm from './LoginForm';
-import { Button } from './ui';
-import content from '../constants/content.json';
+import JoinGameForm from '../forms/JoinGameForm';
+import { Button } from '../ui';
+import content from '../../constants/content.json';
 
 const { home } = content;
 
@@ -17,10 +17,10 @@ function HomePage() {
           <p className="hero-copy">{home.hero.copy}</p>
 
           <div className="hero-actions">
-            <Button to="/login" variant="primary">
+            <Button to="/join" variant="primary">
               {home.hero.primaryCta}
             </Button>
-            <Button type="button" variant="secondary">
+            <Button to="/host" variant="secondary">
               {home.hero.secondaryCta}
             </Button>
           </div>
@@ -47,21 +47,21 @@ function HomePage() {
           </ol>
         </section>
 
-        <section className="quick-login-section" id="login">
-          <div className="quick-login-copy">
+        <section className="quick-join-section" id="join">
+          <div className="quick-join-copy">
             <p className="eyebrow">{home.quickLogin.eyebrow}</p>
             <h2>{home.quickLogin.title}</h2>
             <p>{home.quickLogin.copy}</p>
           </div>
-          <div className="quick-login-card">
-            <LoginForm className="compact-login-form" />
+          <div className="quick-join-card">
+            <JoinGameForm className="compact-join-form" />
           </div>
         </section>
 
         <section className="cta-band" aria-label={home.cta.ariaLabel}>
           <h2>{home.cta.title}</h2>
           <p>{home.cta.copy}</p>
-          <Button to="/login" variant="primary">
+          <Button to="/host" variant="primary">
             {home.cta.button}
           </Button>
         </section>

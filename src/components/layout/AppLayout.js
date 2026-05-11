@@ -1,8 +1,8 @@
 import { NavLink, Outlet } from 'react-router-dom';
-import { useAuth } from '../auth/AuthContext';
-import ProfileDropdown from './ProfileDropdown';
-import config from '../config/config';
-import content from '../constants/content.json';
+import { useAuth } from '../../auth/AuthContext';
+import ProfileDropdown from '../navigation/ProfileDropdown';
+import config from '../../config/config';
+import content from '../../constants/content.json';
 
 const { layout, authLayout } = content;
 
@@ -16,8 +16,8 @@ function AppLayout() {
     <div className="app-template">
       <header className="title-pane">
         <div className="title-pane-inner">
-          <div className="title-brand-row">{config.logoPath}
-            <img className="brand-logo" src="/assets/images/do-u-know-logo.png" alt="Do You Know logo" />
+          <div className="title-brand-row">
+            <img className="brand-logo" src={config.logoPath} alt="Do You Know logo" />
             <div className="title-text">
               <p className="brand-kicker">{activeContent.brandKicker}</p>
               <h1>{activeContent.title}</h1>
@@ -33,7 +33,7 @@ function AppLayout() {
           {isAuthenticated ? (
             <>
               <div className="auth-menu-left">
-                <NavLink to="/dashboard" className={({ isActive }) => (isActive ? 'menu-link active' : 'menu-link')}>
+                <NavLink to="/dashboard" className={({ isActive }) => (isActive ? 'menu-link active' : 'menu-link')} end>
                   {authLayout.menu.dashboard}
                 </NavLink>
                 <NavLink to="/dashboard/create" className={({ isActive }) => (isActive ? 'menu-link active' : 'menu-link')}>
